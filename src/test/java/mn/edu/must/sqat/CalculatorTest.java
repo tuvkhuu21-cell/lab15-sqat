@@ -77,4 +77,18 @@ class CalculatorTest {
     void divideNegativeDivisor() {
         assertEquals(-3, calc.divide(7, -2));
     }
+        @Test
+    void percentOfBasic() {
+        assertEquals(25.0, calc.percentOf(25, 100), 0.0001);
+    }
+
+    @Test
+    void percentOfFractionalResult() {
+        assertEquals(100.0 / 3, calc.percentOf(1, 3), 0.0001);
+    }
+
+    @Test
+    void percentOfZeroDivisor() {
+        assertEquals(0.0, calc.percentOf(10, 0), 0.0001);
+    }
 }
